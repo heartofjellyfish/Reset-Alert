@@ -1,0 +1,6 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+backend/node_modules/
+.wrangler/
+backend/.dev.vars*
